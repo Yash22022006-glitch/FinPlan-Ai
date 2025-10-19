@@ -1,0 +1,7 @@
+{
+  "name": "AI Financial Planner",
+  "description": "An intelligent financial planning application that uses AI to forecast finances, analyze transactions, detect recurring payments, and provide insights into your spending habits. It features an interactive dashboard with balance predictions and a powerful AI assistant to help you manage your money effectively.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
